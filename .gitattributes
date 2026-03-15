@@ -1,0 +1,2 @@
+Binaries/**/*.dll filter=lfs diff=lfs merge=lfs -text
+Binaries/**/*.pdb filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,40 @@
+# --- Unreal Engine Custom Gitignore (With Binaries) ---
+
+# Ignore temporary build files
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+
+# Ignore IDE files
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vscode/
+.idea/
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db
+
+# --- BINARIES SECTION ---
+# By default, we want to keep Binaries for plugin distribution.
+# If you have specific large files (like .pdb) you don't want, 
+# you can add them below.
+!Binaries/
+
+# Optional: If your Binaries folder is huge, you might want to 
+# ignore the heavy Debug Symbols (.pdb) to save space.
+# Uncomment the line below if you want to exclude them:
+# Binaries/**/*.pdb
+
+# Ignore crash reports and logs
+*.log
+*.report
+
+# Ignore built documentation
+Documentation/
